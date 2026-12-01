@@ -18,7 +18,7 @@ class TestStudentImplementation(unittest.TestCase):
 
     def test_student_initialization_and_add_course(self):
         # 1. Arrange: Create a Student instance with ID 20242184
-        student = Student(name="John Doe", student_id="20242184", gpa=3.45)
+        student = Student(name="Alperen Agca", student_id="20242184", gpa=3.45)
 
         # 2. Act: Add a course to the student's course list
         student.add_course("Software Engineering")
