@@ -24,7 +24,7 @@ class Student:
 # --- Example Usage / Testing ---
 if __name__ == "__main__":
     # Creating a Student object
-    student1 = Student(name="John Doe", student_id="S2026001", gpa=3.45)
+    student1 = Student(name="Alperen Agca", student_id="20242184", gpa=3.45)
     
     # Calling methods
     student1.add_course("Object-Oriented Programming")
